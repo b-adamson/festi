@@ -13,8 +13,7 @@ Longer writeup, with GIFs of the output: **https://b-adamson.github.io/festi.htm
 Currently the CMake build is Windows-only.
 
 The core engine was written by hand in 2024–25, without AI assistance. The FPGA accelerator in `fpga/` was added in 2026 and was largely AI-written, then reviewed by me.
-
-The engine was inspired by, and built while following along with, [Brendan Galea's Vulkan tutorial series](https://www.youtube.com/@BrendanGalea), which was an excellent resource for learning the API.
+Inspired by, and built while following along with, [Brendan Galea's Vulkan tutorial series](https://www.youtube.com/@BrendanGalea), which was an excellent resource for learning the API.
 
 ## Features
 
